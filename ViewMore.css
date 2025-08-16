@@ -1,0 +1,67 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: rgb(84, 75, 75);
+}
+main{
+    height: 800px;
+    width: 80%;
+    margin-left: 10%;
+    margin-top: 20px;
+    margin-bottom: 30px;
+    background-color: rgb(77, 89, 57);
+    box-shadow: 10px 15px 20px 5px black;
+    color: white;
+    font-family:Georgia, 'Times New Roman', Times, serif ;
+}
+#part1{
+    display: flex;
+}
+img{
+    height: 300px;
+    width: 300px;
+    /* background-color: rgb(53, 57, 57); */
+}
+#part2{
+    margin: 30px;
+    line-height: 2rem;
+}
+p{
+    padding-top: 10px;
+}
+#Btn button{
+    height: 60px;
+    width: 150px;
+}
+#Btn{
+    margin-left: 40%;
+}
+#Btn1{
+    background-color: rgb(22, 22, 100);
+    color: white;
+    border: none;
+    border-radius: 10px;
+}
+#Btn2{
+    background-color: red;
+    color: white;
+    border: none;
+    margin-left: 15px;
+    border-radius: 10px;
+}
+#btn3{
+    margin-left: 15px;
+    background-color: green;
+    border-radius: 10px;
+    border: none;
+    color: white;
+}
+#review h1{
+    padding-left: 20px;
+}
+#Reviews{
+    padding-left: 30px;
+}

@@ -1,0 +1,38 @@
+.product-info{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    height: 350px;
+    width: 80%;
+    margin: auto;
+    margin-top: 20px;
+    color: white;
+    background-color: rgb(77, 89, 57);
+    box-shadow: 10px 10px 15px 2px black;
+}
+img{
+    height: 300px;
+    width: 300px;
+}
+#remove{
+    height: 50px;
+    width: 150px;
+    background-color: red;
+    border: none;
+    color: white;
+    font-size: 20px;
+}
+
+#total{
+    height: 120px;
+    width: 80%;
+    margin: auto;
+    color: white;
+    box-shadow: 10px 10px 15px 2px black;
+    background-color: rgb(79, 83, 83);
+}
+#backhome{
+    height: 50px;
+    width: 150px;
+    margin-left: 75%;
+}
